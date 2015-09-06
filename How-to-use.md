@@ -23,3 +23,8 @@ LiveCssOn will be a 'button' placed at the side of the window, that you have to 
 
 cssplugin.js will do the rest. 
 
+
+
+
+ps. index.html is just the page I use for developing...
+
