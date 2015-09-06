@@ -26,5 +26,5 @@ cssplugin.js will do the rest.
 
 
 
-ps. index.html is just the page I use for developing...
+ps. index.html is just the page I use to test the stuff I make...
 
