@@ -6,12 +6,15 @@ css:
 
 
 `<link rel="stylesheet" type="text/css" href="//code.jquery.com/ui/1.11.4/themes/smoothness/jquery-ui.css" />`
+
 `<link rel="stylesheet" type="text/css" href="css/cssPlugin.css" />`
 
 script:
 
 `<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>`
+
 `<script src="//code.jquery.com/ui/1.11.4/jquery-ui.js"></script>`
+
 `<script src="js/cssplugin.js"></script>`
 
 then, add an empty div with id="LiveCss", and an empty div with id = "LiveCssOn".
